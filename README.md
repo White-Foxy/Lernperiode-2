@@ -39,7 +39,7 @@ Beim ersten Start fragt Shellmate nach einem **Gemini API Key**. Den gibt es gra
 | Version anzeigen | `shellmate --version` |
 
 > [!NOTE]
-> Die Freigabe im offiziellen Windows-Paketmanager (winget) läuft noch. Bis dahin: `shellmate.exe` unter [Releases](https://github.com/Elias-Phy-Ja/Lernperiode-2/releases) herunterladen und starten. Es muss nichts zusätzlich installiert werden, die Datei enthält alles (auch .NET).
+> Die Freigabe im offiziellen Windows-Paketmanager (winget) läuft noch. Bis dahin: `shellmate.exe` unter [Releases](https://github.com/White-Foxy/Lernperiode-2/releases) herunterladen und starten. Es muss nichts zusätzlich installiert werden, die Datei enthält alles (auch .NET).
 
 > [!CAUTION]
 > Der API Key wird nur lokal unter `%APPDATA%\Shellmate\config.json` gespeichert und nie ins Repository committet.
@@ -67,7 +67,7 @@ GitHub Actions baut dann automatisch `shellmate.exe` und erstellt ein Release (s
 Danach das winget-Paket aktualisieren (neue Version, Link und Prüfsumme werden automatisch eingetragen):
 
 ```
-wingetcreate update EliasWyss.Shellmate --version 1.0.2 --urls https://github.com/Elias-Phy-Ja/Lernperiode-2/releases/download/v1.0.2/shellmate.exe --submit
+wingetcreate update EliasWyss.Shellmate --version 1.0.2 --urls https://github.com/White-Foxy/Lernperiode-2/releases/download/v1.0.2/shellmate.exe --submit
 ```
 
 ## Features
@@ -85,7 +85,7 @@ wingetcreate update EliasWyss.Shellmate --version 1.0.2 --urls https://github.co
 ### 30.10.2026
 - [x] Bewerbung für Winget abgeschlossen.
 - [x] Pull Request läuft --> [Microsoft Winget](https://github.com/microsoft/winget-pkgs/pull/460224)
-- [x] Nächstes Projekt überlegt --> [mini Nmap](https://github.com/Elias-Phy-Ja/mini-Nmap/)
+- [x] Nächstes Projekt überlegt --> [mini Nmap](https://github.com/White-Foxy/mini-Nmap/)
 
 ### 23.10.2026
 - [x] Markdown-Ausgabe mit Spectre.Console: Überschriften, fett/kursiv, Listen, Codeblöcke im Rahmen, Tabellen (`MarkdownRenderer`)
